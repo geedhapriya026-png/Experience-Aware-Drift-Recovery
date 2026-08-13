@@ -1,0 +1,12 @@
+# Experience-Aware Drift Recovery
+
+Research simulation: localization drift, landmark learning, intelligent recovery.
+
+## Run
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+**S** start · **P** presentation · **D** drift · **Space** pause · **Esc** quit

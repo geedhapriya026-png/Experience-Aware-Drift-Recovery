@@ -1,0 +1,59 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & runtime data
+logs/*.log
+logs/*.log.*
+*.log
+
+# Database (local learning memory — optional to keep)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+
+# Generated reports
+reports/pdf/*
+reports/csv/*
+reports/images/*
+!reports/pdf/.gitkeep
+!reports/csv/.gitkeep
+!reports/images/.gitkeep
+
+# Matplotlib / pytest
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local secrets / env
+.env
+.env.*
+*.local
